@@ -1,5 +1,3 @@
-# Install 7ma-generator on your computer
-
 
 ## Install Python 3.7 or later
 
